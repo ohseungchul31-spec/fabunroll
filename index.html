@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="설치·가입 없이 브라우저에서 배관·제관 3D→2D 전개도. 엘보·티·레듀샤·사각↔원형·호퍼·원추 분기·판재 관통 등 16형상, DXF 저장·1:1 인쇄(100 mm 기준선). KS/JIS 호칭·플랜지(공개 규격표 2차 자료 대조). 무료 베타·오프라인 동작·실물 미검증 배지.">
-<title>FabUnroll (팹언롤) — 배관·제관 전개도 프로그램 | 엘보·티·레듀샤·호퍼 무료 웹툴 (v3.3.2)</title>
+<title>FabUnroll (팹언롤) — 배관·제관 전개도 프로그램 | 엘보·티·레듀샤·호퍼 무료 웹툴 (v3.3.3)</title>
 <link rel="canonical" href="https://ohseungchul31-spec.github.io/fabunroll/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
@@ -31,7 +31,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any (web browser)",
   "inLanguage": "ko",
-  "softwareVersion": "3.3.2",
+  "softwareVersion": "3.3.3",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
   "description": "설치·가입 없이 브라우저에서 배관·제관 3D→2D 전개도. 형상 16종, DXF 저장·1:1 인쇄(100 mm 기준선). 무료 베타.",
@@ -136,7 +136,7 @@ button,input,select{font:inherit;color:inherit}
 .stat .v{font-size:15px;font-weight:750;color:#eaf2ff;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat .s{font-size:10px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-.panel2d{flex:0 0 236px;display:flex;flex-direction:column;min-height:0;background:#0a1020;border-top:1px solid var(--line)}
+.panel2d{flex:0 0 300px;display:flex;flex-direction:column;min-height:0;background:#0a1020;border-top:1px solid var(--line)}
 .p2d-head{display:flex;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line);background:rgba(12,20,36,.9);min-height:34px}
 .p2d-head .tt{font-size:11.5px;font-weight:750;letter-spacing:.4px;color:#cfe0ff;white-space:nowrap}
 .legend{display:flex;gap:10px;font-size:10.5px;color:var(--muted);white-space:nowrap}
@@ -176,7 +176,7 @@ body.full3d .viewer3d{flex:1}
   .viewer3d{height:46vh;min-height:300px;flex:0 0 auto}
   .statsbar{grid-template-columns:repeat(2,1fr)}
   .stat .v{font-size:13.5px}
-  .panel2d{height:210px;flex:0 0 auto}
+  .panel2d{height:264px;flex:0 0 auto}
   .viewer-head{max-width:80%}
   .viewer-head h2{font-size:13px}
   .viewer-tools{top:auto;bottom:10px;right:10px}
@@ -231,6 +231,7 @@ table.flt tr.on td{background:rgba(79,143,247,.22);color:#fff;font-weight:700}
 
 /* ===== v3.3 additions ===== */
 .legend .l-o{background:#5ad1ff}
+.legend .l-d{background:#9ff06a}
 .p2d-head{flex-wrap:wrap;row-gap:4px}
 .nest-ctl{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .nest-ctl select{height:24px;border-radius:6px;border:1px solid var(--line);background:#0a1425;color:#cfe0ff;font-size:10.5px;padding:0 4px}
@@ -275,14 +276,14 @@ body.about-open{overflow:hidden}
   <div class="brand">
     <div class="logo">FU</div>
     <div>
-      <h1>FabUnroll <span>v3.3.2</span> <small style="font-size:11px;font-weight:700;color:#ffd24a">무료 베타</small> <small style="font-size:11px;font-weight:600;opacity:.75">팹언롤</small></h1>
-      <p>무설치 오프라인 배관·제관 3D → 2D 전개도 · 형상 16종(v3.3 신규 5종) · KS/JIS 규격 · KS B 1503 플랜지 · 이중관(자켓관) 플랜지<br>K-Factor · 소재 · 접합 오버랩 · 현장 프리셋 DB · 기초 네스팅 · DXF · 중량·재료비<br>v3.3.2 판재 관통 판두께 반영·기준면·틈새 · 실물 미검증 배지(전 형상) · 가로·세로 100 mm 기준선</p>
+      <h1>FabUnroll <span>v3.3.3</span> <small style="font-size:11px;font-weight:700;color:#ffd24a">무료 베타</small> <small style="font-size:11px;font-weight:600;opacity:.75">팹언롤</small></h1>
+      <p>무설치 오프라인 배관·제관 3D → 2D 전개도 · 형상 16종(v3.3 신규 5종) · KS/JIS 규격 · KS B 1503 플랜지 · 이중관(자켓관) 플랜지<br>K-Factor · 소재 · 접합 오버랩 · 현장 프리셋 DB · 기초 네스팅 · DXF · 중량·재료비<br>v3.3.3 2D 동적 치수선(DIM: 전개 폭·높이·최소 높이·등분 피치·홀 치수·보정 요약) · 실물 미검증 배지 · 가로·세로 100 mm 기준선</p>
     </div>
   </div>
   <div class="top-actions">
     <span class="chip">● 오프라인 동작</span>
     <button class="btn ghost" id="btnAbout" type="button" aria-haspopup="dialog" aria-controls="about-fabunroll" title="FabUnroll 소개·사용법·자주 묻는 질문">📖 소개·FAQ</button>
-    <button class="btn primary" id="btnDxf" title="AutoCAD 호환 DXF 저장 (Fitting/MARKING/center/we_text + 한국어 중량표)">⬇ DXF 다운로드</button>
+    <button class="btn primary" id="btnDxf" title="AutoCAD 호환 DXF 저장 (Fitting/MARKING/center/we_text + DIM 치수선 레이어 + 한국어 중량표)">⬇ DXF 다운로드</button>
     <button class="btn" id="btnCsv">CSV 요약</button>
     <button class="btn" id="btnPrint">인쇄용 요약</button>
     <button class="btn ghost" id="btnFull">⛶ 3D 전체화면</button>
@@ -409,16 +410,17 @@ body.about-open{overflow:hidden}
         <div class="rev"><span><b>무료</b> · 현재 기능 전체(계산·2D·3D·DXF·CSV·인쇄)</span><span class="badge free">현재</span></div>
         <div class="rev soon"><span><b>Pro</b> · 신규 기능만: 1:1 인쇄 PDF 타일·정밀 자동 네스팅(최적화)·BOM ZIP·서버 정밀 DXF</span><span class="badge prep">준비중</span></div>
         <div class="rev soon"><span><b>B2B</b> · 레이저·절곡 가공 견적 연결</span><span class="badge b2b">준비중</span></div>
-        <div class="rev"><span><b>v3.3.2</b> · 검수 반영(클로드 조건부·GPT·제미나이) — 전 형상 실물 미검증 배지(기존 11종 ‘수치 검증만, 실물 미검증’) · 홀 중심 offset 정의+경사 방향 화살표(2D·DXF) · 가로·세로 100 mm 기준선 · 경사각 0°초과 70°이하·clearance 0~50 입력 차단 · clearance 0 경고 · DXF 파일명 _UNVERIFIED · 베타 고지 통일</span><span class="badge free">신규</span></div>
+        <div class="rev"><span><b>v3.3.3</b> · 2D 전개도 동적 치수선(DIM) — 전개 폭·최대/최소 높이·등분 피치·홀 장축/단축·보정(오버랩/root gap/ΔL/K) 요약 실시간 갱신 · 겹침 방지 자동 배치 · 치수선(DIM) 표시 토글(기본 ON) · 인쇄/PDF 반영 · DXF 별도 DIM 레이어</span><span class="badge free">신규</span></div>
+        <div class="rev"><span><b>v3.3.2</b> · 검수 반영(클로드 조건부·GPT·제미나이) — 전 형상 실물 미검증 배지(기존 11종 ‘수치 검증만, 실물 미검증’) · 홀 중심 offset 정의+경사 방향 화살표(2D·DXF) · 가로·세로 100 mm 기준선 · 경사각 0°초과 70°이하·clearance 0~50 입력 차단 · clearance 0 경고 · DXF 파일명 _UNVERIFIED · 베타 고지 통일</span><span class="badge free">유지</span></div>
         <div class="rev"><span><b>v3.3.1</b> · 판재 관통 홀 판두께 반영(반타원 2+직선 2변, 장축 D/cosθ+tp·tanθ)·홀 기준면(앞/중립/뒤)·조립 틈새 clearance · 실물 미검증 배지 · 100 mm 기준선(2D·DXF·인쇄)</span><span class="badge free">유지</span></div>
         <div class="rev"><span><b>v3.3</b> · 형상 5종(오벌↔원형·다각 호퍼·배관↔원추·테이퍼 엘보·판재 관통) · 현장 실측 프리셋 DB(localStorage·JSON) · 접합 오버랩 여유 · 기초 네스팅(회전·자동 정렬·1219×2438 시트) — 구현</span><span class="badge free">유지</span></div>
         <div class="rev"><span><b>v3.2</b> · 이중관(자켓관) 플랜지 · K-Factor·ΔL·root gap · 소재 프리셋 · 절곡 마킹선 40등분 — 구현</span><span class="badge free">유지</span></div>
       </div>
       <button class="mini" type="button" disabled>🏭 레이저·절곡 가공 견적 문의 (준비중)</button>
-      <div class="readout" style="font-size:10.5px">클로드 심사 조건 반영: 현재 기능은 무료 유지 · Pro는 신규 기능(1:1 PDF·네스팅)으로만 분리 · 결제는 계속 비활성 · 유료화 전 법률 검토 필요. 프로그램명 <b>FabUnroll (팹언롤)</b> — 대표님 최종 확정(2026-12-24, #33189) · v3.3.2 (무료 베타).</div>
+      <div class="readout" style="font-size:10.5px">클로드 심사 조건 반영: 현재 기능은 무료 유지 · Pro는 신규 기능(1:1 PDF·네스팅)으로만 분리 · 결제는 계속 비활성 · 유료화 전 법률 검토 필요. 프로그램명 <b>FabUnroll (팹언롤)</b> — 대표님 최종 확정(2026-12-24, #33189) · v3.3.3 (무료 베타).</div>
     </section>
 
-    <div class="notice">⚠ <b>베타 · 근사 전개 형상 포함 · 실물 목업 미검증 · CAD 열기 확인(LibreCAD 2.2.0 · 3종 표본) · CAM 미확인</b> — 제작 전 100 mm 기준선과 주요 치수를 확인하고, 시험 절단 후 사용하세요.<br>본 도구의 전개 치수는 참고용입니다. <b>현장 제작 전 반드시 치수 검수를 하십시오.</b> v3.3 신규 5종은 <b>근사 전개 / 분할수 / 실측 확인 필수</b>(오벌·다각 호퍼·원추 분기·테이퍼 엘보는 삼각측량 밴드 전개, 판재 관통 홀은 판두께 반영 반타원 2개+직선 2변·수직 관통 절단 기준). 전 형상에 <b>실물 미검증</b> 배지가 표시됩니다(신규 5종 ’실물 미검증 — 종이/박판 목업 확인 권장’, 기존 11종 ’수치 검증만, 실물 미검증 — 종이/박판 목업 확인 권장’ — 종이/박판 목업 1회 맞춤 확인 권장). 100 mm 기준선(2D·DXF INFO 가로·세로·인쇄용 요약 100 mm 바)으로 1:1 인쇄 배율을 <b>실제 자로 대조</b>하십시오. 절단 전 실측 치수·접합부·가공 여유·시험 조립을 반드시 확인하십시오(5AI 자문: GPT·제미나이·클로드 검수 반영). 치수 기준 OD/Mean/ID/K-Factor 선택 적용 · 전개 보정 ΔL·root gap은 3-1 입력값 적용 · 소재별 K-Factor는 참고값·실측 확인 권장 · 제작 오차·안전에 대한 책임은 사용자에게 있습니다. 오류 제보: ohseungchul31@gmail.com · v3.3.2. 모든 계산은 브라우저 안에서만 처리되며 데이터가 외부로 전송되지 않습니다.</div>
+    <div class="notice">⚠ <b>베타 · 근사 전개 형상 포함 · 실물 목업 미검증 · CAD 열기 확인(LibreCAD 2.2.0 · 3종 표본) · CAM 미확인</b> — 제작 전 100 mm 기준선과 주요 치수를 확인하고, 시험 절단 후 사용하세요.<br>본 도구의 전개 치수는 참고용입니다. <b>현장 제작 전 반드시 치수 검수를 하십시오.</b> v3.3 신규 5종은 <b>근사 전개 / 분할수 / 실측 확인 필수</b>(오벌·다각 호퍼·원추 분기·테이퍼 엘보는 삼각측량 밴드 전개, 판재 관통 홀은 판두께 반영 반타원 2개+직선 2변·수직 관통 절단 기준). 전 형상에 <b>실물 미검증</b> 배지가 표시됩니다(신규 5종 ’실물 미검증 — 종이/박판 목업 확인 권장’, 기존 11종 ’수치 검증만, 실물 미검증 — 종이/박판 목업 확인 권장’ — 종이/박판 목업 1회 맞춤 확인 권장). 100 mm 기준선(2D·DXF INFO 가로·세로·인쇄용 요약 100 mm 바)으로 1:1 인쇄 배율을 <b>실제 자로 대조</b>하십시오. 절단 전 실측 치수·접합부·가공 여유·시험 조립을 반드시 확인하십시오(5AI 자문: GPT·제미나이·클로드 검수 반영). 치수 기준 OD/Mean/ID/K-Factor 선택 적용 · 전개 보정 ΔL·root gap은 3-1 입력값 적용 · 소재별 K-Factor는 참고값·실측 확인 권장 · 제작 오차·안전에 대한 책임은 사용자에게 있습니다. 2D 치수선(DIM)은 전개 형상에서 자동 산출한 참고 치수이며(실시간 갱신·겹침 방지 자동 배치·표시 토글 기본 ON·인쇄/PDF 반영·DXF DIM 레이어), 실제 절단 전 실측 확인이 필요합니다. 오류 제보: ohseungchul31@gmail.com · v3.3.3. 모든 계산은 브라우저 안에서만 처리되며 데이터가 외부로 전송되지 않습니다.</div>
   </aside>
 
   <section class="workspace">
@@ -453,8 +455,9 @@ body.about-open{overflow:hidden}
     <div class="panel2d" id="panel2d">
       <div class="p2d-head">
         <span class="tt">실시간 2D 전개도</span>
-        <span class="legend"><span><i class="l-f"></i>Fitting</span><span><i class="l-fl"></i>FLANGE</span><span><i class="l-m"></i>MARKING</span><span><i class="l-c"></i>center</span><span><i class="l-o"></i>OVERLAP</span></span>
+        <span class="legend"><span><i class="l-f"></i>Fitting</span><span><i class="l-fl"></i>FLANGE</span><span><i class="l-m"></i>MARKING</span><span><i class="l-c"></i>center</span><span><i class="l-o"></i>OVERLAP</span><span><i class="l-d"></i>DIM</span></span>
         <div class="nest-ctl" id="nestCtl">
+          <label class="tool chk" title="2D 전개도 치수선(DIM) 표시 — 입력값 변경 시 실시간 재계산·재배치 (기본 ON)"><input type="checkbox" id="dimOn" checked> 치수선(DIM)</label>
           <label class="tool chk" title="1219×2438(4×8 철판) 시트에 피스를 자동 배열"><input type="checkbox" id="nestOn"> 네스팅</label>
           <select id="nestSheet" title="시트 크기 (mm)"><option value="1219x2438">1219×2438</option><option value="2438x1219">2438×1219</option></select>
           <button class="tab" id="btnRotL" type="button" title="선택 피스 −90° (전체 선택 시 전체)">↺90°</button>
@@ -486,12 +489,14 @@ body.about-open{overflow:hidden}
   </ol>
   <h2>DXF와 1:1 인쇄</h2>
   <p>DXF는 mm 단위이며 절단 외곽선은 Fitting 계열 레이어에 들어갑니다. MARKING·center·INFO 등은 절단 경로에서 제외하세요. 1:1 인쇄는 배율 100%·‘용지에 맞춤’ 해제로 출력한 뒤 가로·세로 100 mm 기준선을 실제 자로 확인하세요.</p>
+  <h2>2D 전개도 치수선(DIM)</h2>
+  <p>2D 전개도에 전개 폭·최대/최소 높이·등분 피치·홀 장축/단축·보정(접합 오버랩·root gap·ΔL·K-Factor) 요약 치수선을 표시합니다. 입력값을 바꾸면 즉시 다시 계산·배치되며(겹침 방지 자동 오프셋), 2D 뷰어의 ‘치수선(DIM)’ 체크박스로 켜고 끌 수 있습니다(기본 ON). 인쇄용 요약과 DXF의 DIM 레이어에도 반영됩니다.</p>
   <h2>자주 묻는 질문</h2>
   <details><summary>무료인가요?</summary><p>네. 지금은 무료 베타입니다. 가입·설치가 없고 입력값은 서버로 보내지 않습니다.</p></details>
   <details><summary>KS·JIS 규격이 맞나요?</summary><p>KS/JIS 호칭과 KS B 1503 플랜지 값은 공개 규격표 2차 자료로 대조했습니다. 규격 원문을 직접 열람한 것은 아니므로 설계·제작 전에 확인해 주세요.</p></details>
   <details><summary>실물로 만들어도 되나요?</summary><p>지금은 전 형상에 ‘실물 미검증’ 표시가 붙는 베타입니다. 제작 전 100 mm 기준선과 주요 치수를 확인하고 시험 절단 후 사용하세요. CAM 호환은 아직 확인하지 못했습니다.</p></details>
   <h2>오류 제보·문의</h2>
-  <p>버전 v3.3.2 · 오류 제보: ohseungchul31@gmail.com (베타 · 근사 전개 형상 포함 · 실물 목업 미검증 · CAD 열기 확인(LibreCAD 2.2.0 · 3종 표본) · CAM 미확인)</p>
+  <p>버전 v3.3.3 · 오류 제보: ohseungchul31@gmail.com (베타 · 근사 전개 형상 포함 · 실물 목업 미검증 · CAD 열기 확인(LibreCAD 2.2.0 · 3종 표본) · CAM 미확인)</p>
   <p class="about-foot">공식 주소: <a href="https://ohseungchul31-spec.github.io/fabunroll/">https://ohseungchul31-spec.github.io/fabunroll/</a> · 무료 베타 · 단일 HTML 오프라인 동작</p>
   </div>
 </section>
@@ -3614,7 +3619,7 @@ const V3 = (function(){
 
 'use strict';
 /* =========================================================================
-   FabUnroll (팹언롤) v3.3.2 — UI / render / export
+   FabUnroll (팹언롤) v3.3.3 — UI / render / export
    ========================================================================= */
 const ERR_CONTACT = 'ohseungchul31@gmail.com';
 const VER_LABEL = '무료 베타';
@@ -3636,7 +3641,7 @@ const state = {
 };
 let MODEL = null;
 const cam = { yaw:-0.65, pitch:0.42, zoom:1, auto:true, drag:false, lx:0, ly:0 };
-const view = { full:false, show2d:true, wire:false, xray:false, dims:true };
+const view = { full:false, show2d:true, wire:false, xray:false, dims:true, dim2d:true };
 
 /* ---------- defaults per shape ---------- */
 const DIM_DEFAULTS = {L:150,Lb:120,Lh:300,H:150,a:300,b:200,D2:88.9,theta:60,seg:2,e:0,alpha:30,ID:115.4,bolts:8,holeD:19,BCD:175,angMode:'90',rcMode:'manual',termMode:'coreSize',jSize:150,jSch:'SCH40',jOD:165.2,jT:7.11,nozSize:'20',D1:500,sides:'6',af:300,zc:120,pw:400,ph:300,tp:10,clearance:0,refPlane:'mid'};
@@ -4390,6 +4395,489 @@ function renderTabs(m){
 }
 
 /* =======================================================================
+   v3.3.3 — 2D 전개도 동적 치수선(DIM) 엔진
+   - 수학·전개 좌표 엔진(core.js / shapes.js) 무변경: 완성된 pieces를 읽어 치수만 산출
+   - 입력값 변경 → refresh() → computeModel() → draw2D() 에서 매번 재계산·재배치
+   - 겹침 방지: 치수 텍스트 후보 위치(슬라이드) 중 기존 텍스트·다른 DIM과 겹치지 않는 자리 선택
+   ======================================================================= */
+const DIM_COLOR = '#9ff06a';
+const DIM_PILL = 'rgba(7,14,27,0.90)';
+const DIM_FONT = 'system-ui, sans-serif';
+const DIM_STATE = { last:null };
+
+function dimFmt(v, d){ const n=Number(v); return (isFinite(n)? n.toFixed(d) : 'NaN'); }
+function dimRound(v, d){ const n=Number(v); const p=Math.pow(10, d===undefined?2:d); return Math.round(n*p)/p; }
+function dimClamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+
+function dimLine(ctx, x1, y1, x2, y2){
+  ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+}
+function dimArrowHead(ctx, x, y, ang, size){
+  const s=size||6, w=s*0.42;
+  ctx.beginPath(); ctx.moveTo(x,y);
+  ctx.lineTo(x - s*Math.cos(ang) + w*Math.sin(ang), y - s*Math.sin(ang) - w*Math.cos(ang));
+  ctx.lineTo(x - s*Math.cos(ang) - w*Math.sin(ang), y - s*Math.sin(ang) + w*Math.cos(ang));
+  ctx.closePath(); ctx.fill();
+}
+function dimArrowH(ctx, x1, x2, y){
+  const len=Math.abs(x2-x1);
+  if(len>=16){ dimArrowHead(ctx, x1, y, Math.PI, 6); dimArrowHead(ctx, x2, y, 0, 6); }
+  else { ctx.beginPath(); ctx.moveTo(x1-3.5,y+3.5); ctx.lineTo(x1+3.5,y-3.5); ctx.moveTo(x2-3.5,y+3.5); ctx.lineTo(x2+3.5,y-3.5); ctx.stroke(); }
+}
+function dimArrowV(ctx, x, yTop, yBot){
+  const len=Math.abs(yBot-yTop);
+  if(len>=16){ dimArrowHead(ctx, x, yTop, -Math.PI/2, 6); dimArrowHead(ctx, x, yBot, Math.PI/2, 6); }
+  else { ctx.beginPath(); ctx.moveTo(x-3.5,yTop+3.5); ctx.lineTo(x+3.5,yTop-3.5); ctx.moveTo(x-3.5,yBot+3.5); ctx.lineTo(x+3.5,yBot-3.5); ctx.stroke(); }
+}
+function dimPillPath(ctx, x, y, w, h, r){
+  r=Math.min(r, w/2, h/2);
+  ctx.beginPath();
+  ctx.moveTo(x+r,y); ctx.lineTo(x+w-r,y); ctx.quadraticCurveTo(x+w,y,x+w,y+r);
+  ctx.lineTo(x+w,y+h-r); ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+  ctx.lineTo(x+r,y+h); ctx.quadraticCurveTo(x,y+h,x,y+h-r);
+  ctx.lineTo(x,y+r); ctx.quadraticCurveTo(x,y,x+r,y); ctx.closePath();
+}
+function dimIntersect(a, b){
+  return !(a.x + a.w <= b.x || b.x + b.w <= a.x || a.y + a.h <= b.y || b.y + b.h <= a.y);
+}
+function dimInBounds(r, W, H, m){
+  m = (m===undefined? 0 : m);
+  return r.x >= m && r.y >= m && (r.x + r.w) <= (W - m) && (r.y + r.h) <= (H - m);
+}
+function dimMeasure(ctx, text, fontPx, weight){
+  ctx.save(); ctx.font=(weight||600)+' '+fontPx+'px '+DIM_FONT;
+  const w=ctx.measureText(String(text)).width; ctx.restore(); return w;
+}
+/* 후보 위치(anchor) 중 겹치지 않고 캔버스 안에 들어오는 첫 자리에 텍스트 상자를 예약한다.
+   mode 'h': anchor {align:'left'|'center'|'right', x|cx, y}
+   mode 'v': anchor {cx, cy} (90° 회전 텍스트 — 상자 폭/높이 교환) */
+function dimPlaceText(ctx, text, fontPx, weight, mode, anchors, occupied, W, H, padX, padY){
+  padX = (padX===undefined?4:padX); padY = (padY===undefined?2:padY);
+  const tw = dimMeasure(ctx, text, fontPx, weight);
+  const lw = tw + padX*2, lh = fontPx + padY*2;
+  for(const a of anchors){
+    let box, cx, cy;
+    if(mode==='v'){ box={x:a.cx - lh/2, y:a.cy - lw/2, w:lh, h:lw}; cx=a.cx; cy=a.cy; }
+    else if(a.align==='left'){ box={x:a.x, y:a.y - lh/2, w:lw, h:lh}; cx=a.x+lw/2; cy=a.y; }
+    else if(a.align==='right'){ box={x:a.x - lw, y:a.y - lh/2, w:lw, h:lh}; cx=a.x-lw/2; cy=a.y; }
+    else { box={x:a.cx - lw/2, y:a.y - lh/2, w:lw, h:lh}; cx=a.cx; cy=a.y; }
+    if(!dimInBounds(box, W, H, 2)) continue;
+    let hit=false;
+    for(const o of occupied){ if(dimIntersect(box, o)){ hit=true; break; } }
+    if(hit) continue;
+    occupied.push(box);
+    return {rect:box, tw, lw, lh, cx, cy, mode, align:a.align||'center', fontPx, anchor:a};
+  }
+  return null;
+}
+function dimDrawPillText(ctx, text, fontPx, weight, placed){
+  if(!placed) return;
+  const r=placed.rect;
+  ctx.save();
+  ctx.fillStyle=DIM_PILL;
+  dimPillPath(ctx, r.x, r.y, r.w, r.h, 3); ctx.fill();
+  ctx.strokeStyle='rgba(159,240,106,0.42)'; ctx.lineWidth=0.8; ctx.stroke();
+  ctx.fillStyle='#ddffc8';
+  ctx.font=(weight||600)+' '+fontPx+'px '+DIM_FONT;
+  ctx.textAlign='center'; ctx.textBaseline='middle';
+  if(placed.mode==='v'){
+    ctx.translate(placed.cx, placed.cy); ctx.rotate(-Math.PI/2);
+    ctx.fillText(text, 0, 0.5);
+  } else {
+    ctx.fillText(text, placed.cx, placed.cy+0.5);
+  }
+  ctx.restore();
+}
+
+/* ----- 전개 피스 외곽(poly)에서 세로 span(x) 프로파일: 최소/최대 높이 ----- */
+function pieceHeightProfile(pc){
+  const poly=pc.poly; if(!poly || poly.length<3) return null;
+  const w=Number(pc.w), h=Number(pc.h); if(!(w>0) || !(h>0)) return null;
+  function spanAt(x){
+    let ymin=Infinity, ymax=-Infinity, n=0;
+    for(let i=0;i<poly.length;i++){
+      const a=poly[i], b=poly[(i+1)%poly.length];
+      const x1=a[0], x2=b[0];
+      if((x1<=x && x<x2) || (x2<=x && x<x1)){
+        const t=(x-x1)/(x2-x1); const y=a[1]+(b[1]-a[1])*t;
+        if(y<ymin) ymin=y; if(y>ymax) ymax=y; n++;
+      }
+    }
+    if(n<2 || !isFinite(ymin) || !isFinite(ymax)) return null;
+    return {ymin:ymin, ymax:ymax, span:ymax-ymin};
+  }
+  const xs=[]; const N=64;
+  for(let i=1;i<N;i++) xs.push(i*w/N);
+  xs.push(0); xs.push(w);   /* 양 끝(seam 모서리)의 최소 높이도 포함 */
+  for(const q of poly){ const x=q[0]; if(x>0 && x<w) xs.push(x); }
+  let mn=null, mx=null; const samples=[];
+  for(const x of xs){
+    const s=spanAt(x); if(!s) continue;
+    samples.push({x:x, ymin:s.ymin, ymax:s.ymax, span:s.span});
+    if(!mn || s.span<mn.span) mn={x:x, ymin:s.ymin, ymax:s.ymax, span:s.span};
+    if(!mx || s.span>mx.span) mx={x:x, ymin:s.ymin, ymax:s.ymax, span:s.span};
+  }
+  if(!mn || !mx) return null;
+  /* 최소 높이가 대칭·복수 지점(양 끝 모서리 등)이면 왼쪽 지점을 고른다 — 라벨이 피스 안쪽으로 들어가게 */
+  let pick=mn;
+  for(const s of samples){ if(s.span <= mn.span + 1e-6 && s.x < pick.x) pick=s; }
+  const varies = (h - mn.span) > Math.max(1.0, h*0.02);
+  const meaningful = mn.span >= h*0.25;   /* 원형·부채꼴 끝단(0에 수렴)은 최소 높이 치수 제외 */
+  return {x:pick.x, ymin:pick.ymin, ymax:pick.ymax, span:pick.span, maxSpan:mx.span, varies:varies, meaningful:meaningful};
+}
+
+/* ----- 등분 피치: 거의 수직인 절곡 마킹선(또는 분할선) 2개 사이 간격 ----- */
+function piecePitchInfo(pc){
+  const w=Number(pc.w), h=Number(pc.h); if(!(w>0) || !(h>0)) return null;
+  const lines=[];
+  for(const mk of (pc.marks||[])){
+    if(!mk || mk.length<2) continue;
+    let x1=Infinity, x2=-Infinity, y1=Infinity, y2=-Infinity;
+    for(const q of mk){ if(q[0]<x1)x1=q[0]; if(q[0]>x2)x2=q[0]; if(q[1]<y1)y1=q[1]; if(q[1]>y2)y2=q[1]; }
+    const dx=x2-x1, dy=y2-y1;
+    if(dx <= Math.max(0.02*w, 0.5) && dy >= 0.25*h) lines.push({x:(x1+x2)/2, y1:y1, y2:y2});
+  }
+  if(lines.length<2) return null;
+  lines.sort((a,b)=>a.x-b.x);
+  const uniq=[];
+  for(const l of lines){ if(!uniq.length || Math.abs(l.x-uniq[uniq.length-1].x) > Math.max(0.002*w, 0.05)) uniq.push(l); }
+  if(uniq.length<2) return null;
+  let best=null;
+  for(let i=1;i<uniq.length;i++){
+    const d=uniq[i].x - uniq[i-1].x; if(!(d>0.05)) continue;
+    const mid=(uniq[i].x + uniq[i-1].x)/2;
+    const score=Math.abs(mid - w/2);
+    if(!best || score<best.score) best={x1:uniq[i-1].x, x2:uniq[i].x, value:d, count:uniq.length+1, score:score};
+  }
+  return best;
+}
+
+/* ----- 홀/관통 형상: 가장 큰 홀의 장축·단축(bbox) ----- */
+function pieceHoleInfo(pc){
+  const holes = pc.holes||[]; if(!holes.length) return null;
+  let best=null;
+  for(const hl of holes){
+    if(!hl || hl.length<3) continue;
+    let x1=Infinity, x2=-Infinity, y1=Infinity, y2=-Infinity;
+    for(const q of hl){ if(q[0]<x1)x1=q[0]; if(q[0]>x2)x2=q[0]; if(q[1]<y1)y1=q[1]; if(q[1]>y2)y2=q[1]; }
+    const w=x2-x1, h=y2-y1; if(!(w>0) || !(h>0)) continue;
+    if(!best || w*h > best.w*best.h) best={x1:x1, x2:x2, y1:y1, y2:y2, w:w, h:h, cx:(x1+x2)/2, cy:(y1+y2)/2};
+  }
+  if(!best) return null;
+  best.isCircle = Math.abs(best.w - best.h) <= Math.max(0.08, 0.01*Math.max(best.w, best.h));
+  return best;
+}
+
+/* ----- 보정 요약(0보다 큰 접합 오버랩 / root gap / ΔL / K-Factor) ----- */
+function dimSummaryParts(m){
+  const s = m && m.summary; if(!s) return [];
+  const parts=[];
+  if(Number(s.overlap)>0) parts.push(`접합 오버랩 +${fmt(Number(s.overlap),0)} mm (${s.overlapSide==='both'?'양쪽':'한쪽'})`);
+  if(Number(s.rootGap)>0) parts.push(`root gap ${fmt(Number(s.rootGap),1)} mm`);
+  if(Number(s.deltaL)!==0) parts.push(`ΔL ${Number(s.deltaL)>0?'+':''}${fmt(Number(s.deltaL),1)} mm`);
+  if(s.basis==='K') parts.push(`K-Factor ${Number(s.K).toFixed(2)}`);
+  return parts;
+}
+
+function buildPieceDimData(pc, m){
+  const d = { pieceId:pc.id, name:pc.name, isSection:(pc.drawKind==='section'), w:Number(pc.w), h:Number(pc.h),
+    minH:null, pitch:null, hole:null, holeCirclePrefix:'' };
+  if(d.isSection) return d;
+  const prof = pieceHeightProfile(pc);
+  if(prof && prof.meaningful && prof.varies){
+    d.minH = { value:prof.span, x:prof.x, yLow:prof.ymin, yHigh:prof.ymax };
+  }
+  const pitch = piecePitchInfo(pc);
+  if(pitch) d.pitch = { value:pitch.value, x1:pitch.x1, x2:pitch.x2, count:pitch.count };
+  const hole = pieceHoleInfo(pc);
+  if(hole){
+    d.hole = hole;
+    if(hole.isCircle){
+      d.holeCirclePrefix = pc.isFlange ? ((m.shape==='flange' || m.shape==='jacketFlange') && hole.w < 0.25*pc.w ? '볼트홀 ' : '보어 ') : '';
+    }
+  }
+  return d;
+}
+
+/* ----- 화면(draw2D)용: 전개 피스 + 변환함수 위에 DIM 배치·그리기 ----- */
+function drawDims2D(ctx, W, H, show, transforms, scale, maxH, oyTop){
+  const occupied=[]; const anns=[];
+  const small = (W < 520 || H < 170);
+  const fsMain = small ? 9.2 : 10.5;
+  const fsSub  = small ? 8.4 : 9.6;
+
+  /* 1) 기존 2D 텍스트·기준선 자리 예약(겹침 방지 대상) */
+  ctx.save();
+  if(MODEL.approx){
+    const t=(MODEL.approx.approx?'⚠ ':'')+MODEL.approx.label;
+    const tw=dimMeasure(ctx, t, 10.5, 600);
+    occupied.push({x:W-12-tw-3, y:3, w:tw+6, h:15, tag:'approx'});
+  }
+  if(MODEL.mockup){
+    const t='⚠ '+MODEL.mockup.text;
+    const tw=dimMeasure(ctx, t, 10.5, 600);
+    occupied.push({x:W-12-tw-3, y:16, w:tw+6, h:15, tag:'mockup'});
+  }
+  show.forEach((p,i)=>{
+    const tr=transforms[i];
+    const shortT = show.length>2 ? `${String(p.name).replace(/\s*\(.*$/,'')} — ${fmt(p.w,1)}×${fmt(p.h,1)}` : null;
+    const titleTxt = p.drawKind==='section' ? (shortT || `${p.name} — ${fmt(p.w,1)} × ${fmt(p.h,1)} mm`) : (shortT || `${p.name}${p.mult>1?`  ×${p.mult}매`:''} — ${fmt(p.w,1)} × ${fmt(p.h,1)} mm`);
+    const tw=dimMeasure(ctx, titleTxt, 11, 600);
+    occupied.push({x:tr.X(0)-2, y:oyTop-18, w:tw+6, h:15, tag:'title'});
+    if(p.drawKind!=='section'){
+      const mw=dimMeasure(ctx, `MARKING ${p.marks.length}선`, 12, 600);
+      occupied.push({x:tr.X(p.w)-(11>9?78:46)-2, y:tr.Y(0)+2, w:Math.max(78, mw+4), h:14, tag:'marking'});
+    }
+    if(p.overlapLabel){
+      const t=`OVERLAP +${p.overlap?p.overlap.mm:''}mm`;
+      const tw=dimMeasure(ctx, t, 9.5, 600);
+      const lx=tr.X(p.overlapLabel.x)-22, ly=tr.Y(p.overlapLabel.y);
+      occupied.push({x:lx-2, y:ly-11, w:tw+6, h:14, tag:'overlap'});
+    }
+    if(p.tiltArrow){
+      const ta=p.tiltArrow;
+      const ax=tr.X(ta.x1), ay=tr.Y(ta.y), bx=tr.X(ta.x2);
+      const ty=(ay<tr.Y(ta.y)? ay-4 : ay+12);
+      const tw=dimMeasure(ctx, ta.text, 9.5, 600);
+      occupied.push({x:Math.min(ax,bx)-2, y:ty-11, w:tw+6, h:14, tag:'tilt'});
+    }
+  });
+  const calPx=100*scale;
+  if(calPx>8 && calPx<=W-40){
+    const calTxt=`100 mm 기준선 (화면 ${calPx.toFixed(0)}px 축소 표시 · 1:1 인쇄 실측은 인쇄용 요약의 100 mm 바)`;
+    const calTw=dimMeasure(ctx, calTxt, 10, 600);
+    occupied.push({x:10, y:H-30, w:Math.max(calPx+8, 14+calTw+4), h:26, tag:'calib'});
+  }
+  ctx.restore();
+
+  /* 2) 보정 요약(오버랩/root gap/ΔL/K) — 있으면 좌상단 */
+  let summaryInfo=null;
+  const sumParts = dimSummaryParts(MODEL);
+  if(sumParts.length){
+    const full='보정: '+sumParts.join(' · ');
+    let pl = dimPlaceText(ctx, full, fsSub, 700, 'h', [{align:'left', x:10, y:13}], occupied, W, H, 4, 2);
+    if(pl){
+      summaryInfo={text:full, value:sumParts, rect:pl.rect};
+      dimDrawPillText(ctx, full, fsSub, 700, pl);
+    } else {
+      /* 한 줄이 안 들어가면 조각별 줄바꿈 */
+      const lines=[]; let cur='보정: '; let piecesTxt=[];
+      for(const part of sumParts){
+        const trial = piecesTxt.length? cur+part : cur+part;
+        if(dimMeasure(ctx, trial, fsSub, 700) > W-24 && piecesTxt.length){ lines.push(cur.slice(0,-3)); piecesTxt=[]; cur=part+' · '; }
+        else { cur=trial+' · '; }
+        piecesTxt.push(part);
+      }
+      if(piecesTxt.length) lines.push(cur.slice(0,-3));
+      const placedLines=[];
+      lines.slice(0,3).forEach((ln,idx)=>{
+        const q=dimPlaceText(ctx, ln, fsSub, 700, 'h', [{align:'left', x:10, y:13+idx*14}], occupied, W, H, 4, 2);
+        if(q){ dimDrawPillText(ctx, ln, fsSub, 700, q); placedLines.push({text:ln, rect:q.rect}); }
+      });
+      if(placedLines.length) summaryInfo={text:placedLines.map(l=>l.text).join(' / '), value:sumParts, rect:placedLines[0].rect, lines:placedLines.map(l=>l.rect)};
+    }
+  }
+
+  /* 3) 피스별 DIM */
+  show.forEach((pc,i)=>{
+    const tr=transforms[i]; const pd=buildPieceDimData(pc, MODEL);
+    if(pd.isSection) return;
+    const x0=tr.X(0), xw=tr.X(pd.w), y0=tr.Y(0), yTop=tr.Y(pd.h);
+
+    /* ---- 3-1) 전개 폭 W (아래쪽 가로 치수) ---- */
+    {
+      const dimY = Math.min(H-8, y0 + 14);
+      const text = `W ${dimFmt(pd.w,1)} mm`;
+      const mid=(x0+xw)/2;
+      const anchors=[]; const step=Math.max(24, Math.min(40, (xw-x0)*0.25));
+      anchors.push({cx:mid, y:dimY});
+      for(let k=1;k<=8;k++){ anchors.push({cx:mid - k*step, y:dimY}); anchors.push({cx:mid + k*step, y:dimY}); }
+      let pl = dimPlaceText(ctx, text, fsMain, 700, 'h', anchors, occupied, W, H, 4, 2);
+      if(!pl) pl = dimPlaceText(ctx, text, fsSub, 700, 'h', anchors, occupied, W, H, 4, 2);
+      if(pl){
+        ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+        dimLine(ctx, x0, y0+1, x0, dimY+4);
+        dimLine(ctx, xw, y0+1, xw, dimY+4);
+        dimLine(ctx, x0, dimY, xw, dimY);
+        dimArrowH(ctx, x0, xw, dimY);
+        ctx.restore();
+        dimDrawPillText(ctx, text, pl.fontPx, 700, pl);
+        anns.push({id:pd.pieceId+':W', type:'W', pieceId:pd.pieceId, text:text, value:dimRound(pd.w,3), unit:'mm', rect:pl.rect, fontSize:pl.fontPx,
+          lines:[[x0,dimY,xw,dimY],[x0,y0+1,x0,dimY+4],[xw,y0+1,xw,dimY+4]]});
+      }
+    }
+
+    /* ---- 3-2) 최대 높이 H (오른쪽 세로 치수, 90° 회전 텍스트) ---- */
+    {
+      const dimX = Math.min(W-10, xw + 16);
+      const text = `H ${dimFmt(pd.h,1)} mm`;
+      const midY=(yTop+y0)/2;
+      const tw = dimMeasure(ctx, text, fsMain, 700); const lw = tw+8;
+      const stepY=Math.max(16, lw*0.33);
+      const anchors=[{cx:dimX, cy:midY}];
+      for(let k=1;k<=7;k++){ anchors.push({cx:dimX, cy:midY - k*stepY}); anchors.push({cx:dimX, cy:midY + k*stepY}); }
+      let pl = dimPlaceText(ctx, text, fsMain, 700, 'v', anchors, occupied, W, H, 4, 2);
+      if(!pl) pl = dimPlaceText(ctx, text, fsSub, 700, 'v', anchors, occupied, W, H, 4, 2);
+      if(pl){
+        ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+        dimLine(ctx, xw+1, y0, dimX+4, y0);
+        dimLine(ctx, xw+1, yTop, dimX+4, yTop);
+        dimLine(ctx, dimX, yTop, dimX, y0);
+        dimArrowV(ctx, dimX, yTop, y0);
+        ctx.restore();
+        dimDrawPillText(ctx, text, pl.fontPx, 700, pl);
+        anns.push({id:pd.pieceId+':H', type:'H', pieceId:pd.pieceId, text:text, value:dimRound(pd.h,3), unit:'mm', rect:pl.rect, fontSize:pl.fontPx,
+          lines:[[dimX,yTop,dimX,y0],[xw+1,y0,dimX+4,y0],[xw+1,yTop,dimX+4,yTop]]});
+      }
+    }
+
+    /* ---- 3-3) 최소 높이 Hmin (곡선/사선 절단 형상) ---- */
+    if(pd.minH){
+      const fX=tr.X(pd.minH.x), fyLow=tr.Y(pd.minH.yLow), fyHigh=tr.Y(pd.minH.yHigh);
+      const midY=(fyLow+fyHigh)/2;
+      const text=`최소 높이 ${dimFmt(pd.minH.value,1)} mm`;
+      const tw=dimMeasure(ctx, text, fsSub, 600); const lh=fsSub+4;
+      const anchors=[];
+      for(const side of [1,-1]){
+        const dimX = side>0 ? Math.min(W-8, fX+13) : Math.max(8, fX-13);
+        const baseX = side>0 ? dimX+5 : dimX-5;
+        const align = side>0 ? 'left' : 'right';
+        for(const off of [0, lh+3, -(lh+3), 2*(lh+3), -2*(lh+3), 3*(lh+3), -3*(lh+3)]){
+          anchors.push({align:align, x:baseX, y:midY+off, side:side, dimX:dimX});
+        }
+      }
+      let pl = dimPlaceText(ctx, text, fsSub, 600, 'h', anchors, occupied, W, H, 4, 2);
+      if(pl){
+        const side=pl.anchor.side, dimX=pl.anchor.dimX;
+        ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+        dimLine(ctx, fX, fyLow, dimX + side*4, fyLow);
+        dimLine(ctx, fX, fyHigh, dimX + side*4, fyHigh);
+        dimLine(ctx, dimX, fyHigh, dimX, fyLow);
+        dimArrowV(ctx, dimX, fyHigh, fyLow);
+        ctx.restore();
+        dimDrawPillText(ctx, text, pl.fontPx, 600, pl);
+        anns.push({id:pd.pieceId+':Hmin', type:'Hmin', pieceId:pd.pieceId, text:text, value:dimRound(pd.minH.value,3), unit:'mm', rect:pl.rect, fontSize:pl.fontPx,
+          lines:[[dimX,fyHigh,dimX,fyLow],[fX,fyLow,dimX+side*4,fyLow],[fX,fyHigh,dimX+side*4,fyHigh]]});
+      }
+    }
+
+    /* ---- 3-4) 홀 / 관통 형상 장축·단축 (또는 원형 Ø) ---- */
+    if(pd.hole){
+      const hx1=tr.X(pd.hole.x1), hx2=tr.X(pd.hole.x2), hy1=tr.Y(pd.hole.y1), hy2=tr.Y(pd.hole.y2);
+      const hcx=(hx1+hx2)/2, hcy=(hy1+hy2)/2;
+      if(pd.hole.isCircle){
+        const text=`${pd.holeCirclePrefix}Ø${dimFmt(pd.hole.w,2)} mm`;
+        const step=Math.max(10, Math.min(30, (hx2-hx1)*0.22));
+        const dy=Math.max(10, fsSub+4);
+        const anchors=[];
+        for(const oy of [0, -dy, dy, -2*dy, 2*dy]){
+          anchors.push({cx:hcx, y:hcy+oy});
+          for(let k=1;k<=6;k++){ anchors.push({cx:hcx-k*step, y:hcy+oy}); anchors.push({cx:hcx+k*step, y:hcy+oy}); }
+        }
+        let pl=dimPlaceText(ctx, text, fsSub, 600, 'h', anchors, occupied, W, H, 4, 2);
+        if(pl){
+          ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+          dimLine(ctx, hx1, hcy, hx2, hcy);
+          dimArrowH(ctx, hx1, hx2, hcy);
+          ctx.restore();
+          dimDrawPillText(ctx, text, pl.fontPx, 600, pl);
+          anns.push({id:pd.pieceId+':HoleDia', type:'HoleDia', pieceId:pd.pieceId, text:text, value:dimRound(pd.hole.w,3), unit:'mm', rect:pl.rect, fontSize:pl.fontPx,
+            lines:[[hx1,hcy,hx2,hcy]]});
+        }
+      } else {
+        /* 장축 — 홀 위쪽 가로 치수 */
+        const offTop = Math.min(14, Math.max(6, (hy2 - yTop)*0.5));
+        const dimY = hy2 - offTop;
+        const majorText=`장축 ${dimFmt(pd.hole.w,2)} mm`;
+        const step=Math.max(16, Math.min(40, (hx2-hx1)*0.3));
+        const majAnchors=[{cx:hcx, y:dimY}];
+        for(let k=1;k<=5;k++){ majAnchors.push({cx:hcx-k*step, y:dimY}); majAnchors.push({cx:hcx+k*step, y:dimY}); }
+        for(let k=1;k<=3;k++){ majAnchors.push({cx:hcx, y:dimY+k*16}); majAnchors.push({cx:hcx, y:dimY-k*16}); }
+        let plM = dimPlaceText(ctx, majorText, fsSub, 600, 'h', majAnchors, occupied, W, H, 4, 2);
+        if(plM){
+          ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+          dimLine(ctx, hx1, hy2-1, hx1, dimY-4);
+          dimLine(ctx, hx2, hy2-1, hx2, dimY-4);
+          dimLine(ctx, hx1, dimY, hx2, dimY);
+          dimArrowH(ctx, hx1, hx2, dimY);
+          ctx.restore();
+          dimDrawPillText(ctx, majorText, plM.fontPx, 600, plM);
+          anns.push({id:pd.pieceId+':HoleMajor', type:'HoleMajor', pieceId:pd.pieceId, text:majorText, value:dimRound(pd.hole.w,3), unit:'mm', rect:plM.rect, fontSize:plM.fontPx,
+            lines:[[hx1,dimY,hx2,dimY],[hx1,hy2-1,hx1,dimY-4],[hx2,hy2-1,hx2,dimY-4]]});
+        }
+        /* 단축 — 홀 오른쪽(또는 왼쪽) 세로 치수, 90° 회전 텍스트 */
+        const minorText=`단축 ${dimFmt(pd.hole.h,2)} mm`;
+        const tw=dimMeasure(ctx, minorText, fsSub, 600); const lw=tw+8;
+        const minAnchors=[];
+        for(const side of [1,-1]){
+          const space = side>0 ? (xw-hx2) : (hx1-x0);
+          const offBase = Math.min(24, Math.max(10, space*0.5 + 4));
+          const stepY=Math.max(10, lw*0.22);
+          for(const extra of [0, 10, -6]){
+            const offR = Math.max(6, offBase + extra);
+            const dimX = side>0 ? Math.min(W-8, hx2+offR) : Math.max(8, hx1-offR);
+            for(const off of [0, stepY, -stepY, 2*stepY, -2*stepY, 3*stepY, -3*stepY, 4*stepY, -4*stepY]){
+              minAnchors.push({cx:dimX, cy:hcy+off, side:side, dimX:dimX});
+            }
+          }
+        }
+        let plN = dimPlaceText(ctx, minorText, fsSub, 600, 'v', minAnchors, occupied, W, H, 4, 2);
+        if(plN){
+          const side=plN.anchor.side, dimX=plN.anchor.dimX;
+          ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+          dimLine(ctx, hx2+side*1, hy2, dimX + side*4, hy2);
+          dimLine(ctx, hx2+side*1, hy1, dimX + side*4, hy1);
+          dimLine(ctx, dimX, hy2, dimX, hy1);
+          dimArrowV(ctx, dimX, hy2, hy1);
+          ctx.restore();
+          dimDrawPillText(ctx, minorText, plN.fontPx, 600, plN);
+          anns.push({id:pd.pieceId+':HoleMinor', type:'HoleMinor', pieceId:pd.pieceId, text:minorText, value:dimRound(pd.hole.h,3), unit:'mm', rect:plN.rect, fontSize:plN.fontPx,
+            lines:[[dimX,hy2,dimX,hy1],[hx2+side*1,hy1,dimX+side*4,hy1],[hx2+side*1,hy2,dimX+side*4,hy2]]});
+        }
+      }
+    }
+
+    /* ---- 3-5) 등분 피치 (절곡 마킹선 인접 2선 사이) ---- */
+    if(pd.pitch){
+      const p1=tr.X(pd.pitch.x1), p2=tr.X(pd.pitch.x2), pMid=(p1+p2)/2;
+      const off=Math.max(6, Math.min(12, (y0-yTop)*0.10));
+      const pitchY=y0-off;
+      const text=`등분 피치 ${dimFmt(pd.pitch.value,2)} mm`;
+      const tw=dimMeasure(ctx, text, fsSub, 600); const lh=fsSub+4;
+      const anchors=[];
+      const yAbove=pitchY - lh/2 - 4, yBelow=pitchY + lh/2 + 4;
+      anchors.push({cx:pMid, y:yAbove});
+      for(let k=1;k<=10;k++){ anchors.push({cx:pMid - k*22, y:yAbove}); anchors.push({cx:pMid + k*22, y:yAbove}); }
+      anchors.push({cx:pMid, y:yBelow});
+      for(let k=1;k<=6;k++){ anchors.push({cx:pMid - k*22, y:yBelow}); anchors.push({cx:pMid + k*22, y:yBelow}); }
+      for(const dy of [-(lh+4), -(2*lh+8), (lh+4)]){ anchors.push({cx:pMid, y:yAbove+dy}); }
+      let pl = dimPlaceText(ctx, text, fsSub, 600, 'h', anchors, occupied, W, H, 4, 2);
+      if(pl){
+        ctx.save(); ctx.strokeStyle=DIM_COLOR; ctx.fillStyle=DIM_COLOR; ctx.lineWidth=1;
+        dimLine(ctx, p1, y0-1, p1, pitchY-4);
+        dimLine(ctx, p2, y0-1, p2, pitchY-4);
+        dimLine(ctx, p1, pitchY, p2, pitchY);
+        dimArrowH(ctx, p1, p2, pitchY);
+        /* 라벨이 치수 구간에서 슬라이드된 경우 지시선 */
+        const lr=pl.rect; const nearX = pl.cx < pMid ? lr.x+lr.w : lr.x; const gapX = pl.cx < pMid ? (pMid - (lr.x+lr.w)) : (lr.x - pMid);
+        if(gapX > 4){
+          const ly = (lr.y > pitchY) ? lr.y : (lr.y+lr.h);
+          dimLine(ctx, pMid, pitchY, nearX, ly);
+        }
+        ctx.restore();
+        dimDrawPillText(ctx, text, pl.fontPx, 600, pl);
+        anns.push({id:pd.pieceId+':Pitch', type:'Pitch', pieceId:pd.pieceId, text:text, value:dimRound(pd.pitch.value,3), unit:'mm', rect:pl.rect, fontSize:pl.fontPx,
+          lines:[[p1,pitchY,p2,pitchY]]});
+      }
+    }
+  });
+
+  return {on:true, canvas:{W:W, H:H}, scale:scale, shape:MODEL.shape, activePiece:state.activePiece,
+    pieces:show.map(p=>p.id), annotations:anns, summary:summaryInfo, summaryParts:sumParts,
+    _occ: occupied.map(o=>({x:Math.round(o.x*10)/10, y:Math.round(o.y*10)/10, w:Math.round(o.w*10)/10, h:Math.round(o.h*10)/10, tag:o.tag||'label'}))};
+}
+
+/* =======================================================================
    2D unfolding renderer
    ======================================================================= */
 function fitCanvas(c){
@@ -4535,31 +5023,53 @@ function draw2D(){
   ctx.strokeStyle='rgba(120,150,200,0.07)'; ctx.lineWidth=1;
   for(let x=0;x<W;x+=24){ ctx.beginPath(); ctx.moveTo(x+0.5,0); ctx.lineTo(x+0.5,H); ctx.stroke(); }
   for(let y=0;y<H;y+=24){ ctx.beginPath(); ctx.moveTo(0,y+0.5); ctx.lineTo(W,y+0.5); ctx.stroke(); }
-  if(!MODEL || MODEL.error){ ctx.fillStyle='#7c8aa5'; ctx.font='13px system-ui'; ctx.fillText('표시할 전개도가 없습니다.', 18, 28); return; }
+  const dimOn = (view.dim2d !== false);
+  if(!MODEL || MODEL.error){
+    ctx.fillStyle='#7c8aa5'; ctx.font='13px system-ui'; ctx.fillText('표시할 전개도가 없습니다.', 18, 28);
+    DIM_STATE.last = {on:dimOn, canvas:{W:W,H:H}, error:(MODEL && MODEL.error) || 'no model', annotations:[], summary:null};
+    return;
+  }
   const all = MODEL.pieces;
-  if(state.nesting && state.nesting.on){ draw2DNesting(ctx,W,H,all); return; }
+  if(state.nesting && state.nesting.on){
+    draw2DNesting(ctx,W,H,all);
+    DIM_STATE.last = {on:dimOn, nesting:true, canvas:{W:W,H:H}, annotations:[], summary:null};
+    return;
+  }
   const show = state.activePiece<0 ? all : [all[state.activePiece]];
-  const gap = 50;
+  const gapPx = dimOn ? 38 : 26;
+  const left = dimOn ? 30 : 22, right = dimOn ? 36 : 22;
+  const titleH = 18, top = 22 + titleH;
+  const bottom = dimOn ? 54 : 22;
   let totalW=0, maxH=0;
   for(const p of show){ totalW += p.w; maxH=Math.max(maxH,p.h); }
-  totalW += gap*(show.length-1);
-  const margin = 22, titleH = 18;
-  const scale = Math.min((W-2*margin)/totalW, (H-2*margin-titleH)/maxH);
-  let ox = margin + Math.max(0, ((W-2*margin) - totalW*scale)/2);
-  const oyTop = margin + titleH + Math.max(0, ((H-2*margin-titleH) - maxH*scale)/2);
+  const availW = Math.max(10, W - left - right - gapPx*(show.length-1));
+  const availH = Math.max(10, H - top - bottom);
+  let scale = Math.min(availW/totalW, availH/maxH);
+  if(!(scale>0) || !isFinite(scale)) scale = 0.001;
+  const usedW = totalW*scale + gapPx*(show.length-1);
+  let px = left + Math.max(0, (W - left - right - usedW)/2);
+  const oyTop = top + Math.max(0, (availH - maxH*scale)/2);
   ctx.font = '600 11px system-ui, sans-serif'; ctx.textBaseline='alphabetic';
   if(MODEL.approx){
     ctx.fillStyle= MODEL.approx.approx ? '#ffd24a' : '#9db2d6'; ctx.font='600 10.5px system-ui, sans-serif'; ctx.textAlign='right';
     ctx.fillText((MODEL.approx.approx?'⚠ ':'')+MODEL.approx.label, W-12, 15); ctx.textAlign='start';
   }
   if(MODEL.mockup){ ctx.fillStyle='#ffd24a'; ctx.font='600 10.5px system-ui, sans-serif'; ctx.textAlign='right'; ctx.fillText('⚠ '+MODEL.mockup.text, W-12, 28); ctx.textAlign='start'; }
+  const transforms=[];
   for(const p of show){
-    const X = x => ox + x*scale;
+    const px0 = px;
+    const X = x => px0 + x*scale;
     const Y = y => oyTop + (maxH - y)*scale;
+    transforms.push({X:X, Y:Y});
     const shortT = show.length>2 ? `${String(p.name).replace(/\s*\(.*$/,'')} — ${fmt(p.w,1)}×${fmt(p.h,1)}` : null;
     const titleT = p.drawKind==='section' ? (shortT || `${p.name} — ${fmt(p.w,1)} × ${fmt(p.h,1)} mm`) : shortT;
     drawPiece2DOn(ctx, p, X, Y, oyTop-7, X(0), 11, titleT, false);
-    ox += p.w*scale + gap*scale;
+    px += p.w*scale + gapPx;
+  }
+  if(dimOn){
+    DIM_STATE.last = drawDims2D(ctx, W, H, show, transforms, scale, maxH, oyTop);
+  } else {
+    DIM_STATE.last = {on:false, hidden:true, canvas:{W:W,H:H}, scale:scale, shape:MODEL.shape, annotations:[], summary:null};
   }
   drawCalibrationBar(ctx, W, H, scale, 14, H-12);
 }
@@ -4640,6 +5150,7 @@ function bindViewer(){
   el('btnFull2').addEventListener('click', toggleFull);
   document.querySelectorAll('[data-vpreset]').forEach(b=>b.addEventListener('click', ()=>applyViewPreset(b.dataset.vpreset)));
   document.querySelectorAll('[data-vmode]').forEach(b=>b.addEventListener('click', ()=>toggleViewMode(b.dataset.vmode)));
+  const dimCb=el('dimOn'); if(dimCb) dimCb.addEventListener('change', e=>{ view.dim2d = !!e.target.checked; draw2D(); });
   window.addEventListener('resize', ()=>{ draw2D(); draw3D(); });
   window.addEventListener('keydown', e=>{
     if(e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName||'')) return;
@@ -4684,6 +5195,85 @@ function dxfText(L, handle, layer, x, y, h, text, align){
   dxfPair(L,10,x.toFixed(2)); dxfPair(L,20,y.toFixed(2)); dxfPair(L,30,'0.0'); dxfPair(L,40,h.toFixed(1));
   dxfPair(L,1,String(text)); dxfPair(L,100,'AcDbText');
 }
+
+/* v3.3.3 — DXF DIM 레이어: 치수선·수치 텍스트 (절단 레이어와 분리 · CAD에서 선택 삭제 가능) */
+function dimTextWidthMm(text, h){
+  let w=0; for(const ch of String(text)){ w += (ch.charCodeAt(0) >= 0x2E80 ? 1.0 : 0.62) * h; }
+  return w;
+}
+function dxfDimPiece(L, nextH, pd, ox){
+  if(!pd || pd.isSection) return;
+  const t=(x,y)=>[ox+x, y];
+  /* W — 전개 폭 (아래쪽 가로 치수선) */
+  {
+    const y=-20;
+    dxfPolyline(L, nextH(), 'DIM', [t(0,-2), t(0,y-3)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.w,-2), t(pd.w,y-3)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(0,y), t(pd.w,y)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(0,y), t(2.2,y+1.7)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.w,y), t(pd.w-2.2,y+1.7)], false);
+    const txt=`W ${dimFmt(pd.w,1)} mm`;
+    dxfText(L, nextH(), 'DIM', ox + Math.max(0, pd.w/2 - dimTextWidthMm(txt,4)/2), y-5.5, 4.0, txt);
+  }
+  /* H — 최대 높이 (오른쪽 세로 치수선) */
+  {
+    const x = ox + pd.w + 12;
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.w+2,0), [x+3,0]], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.w+2,pd.h), [x+3,pd.h]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x,0], [x,pd.h]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x,0], [x-2.2,1.7]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x,pd.h], [x-2.2,pd.h-1.7]], false);
+    const txt=`H ${dimFmt(pd.h,1)} mm`;
+    dxfText(L, nextH(), 'DIM', x+2, pd.h/2 - 2, 4.0, txt);
+  }
+  /* Hmin — 최소 높이 (곡선/사선 절단 형상) */
+  if(pd.minH){
+    const x = ox + pd.minH.x + 12;
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.minH.x, pd.minH.yLow), [x+3, pd.minH.yLow]], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.minH.x, pd.minH.yHigh), [x+3, pd.minH.yHigh]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x, pd.minH.yLow], [x, pd.minH.yHigh]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x, pd.minH.yLow], [x-2.2, pd.minH.yLow+1.7]], false);
+    dxfPolyline(L, nextH(), 'DIM', [[x, pd.minH.yHigh], [x-2.2, pd.minH.yHigh-1.7]], false);
+    dxfText(L, nextH(), 'DIM', x+2, (pd.minH.yLow+pd.minH.yHigh)/2 - 1.5, 3.5, `최소 높이 ${dimFmt(pd.minH.value,1)} mm`);
+  }
+  /* 홀 / 관통 — 장축·단축 (원형은 Ø) */
+  if(pd.hole){
+    const h=pd.hole;
+    const majorText = h.isCircle ? `${pd.holeCirclePrefix}Ø${dimFmt(h.w,2)} mm` : `장축 ${dimFmt(h.w,2)} mm`;
+    if(h.isCircle){
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x1, h.cy), t(h.x2, h.cy)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x1, h.cy), t(h.x1+2.2, h.cy+1.7)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x2, h.cy), t(h.x2-2.2, h.cy+1.7)], false);
+      dxfText(L, nextH(), 'DIM', ox + h.cx - dimTextWidthMm(majorText,4)/2, h.cy + 2, 4.0, majorText);
+    } else {
+      const yd = h.y2 + Math.min(16, Math.max(10, (pd.h - h.y2)*0.4));
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x1, h.y2), t(h.x1, yd+3)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x2, h.y2), t(h.x2, yd+3)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x1, yd), t(h.x2, yd)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x1, yd), t(h.x1+2.2, yd+1.7)], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x2, yd), t(h.x2-2.2, yd+1.7)], false);
+      dxfText(L, nextH(), 'DIM', ox + h.cx - dimTextWidthMm(majorText,4)/2, yd + 2, 4.0, majorText);
+      const xd = h.x2 + Math.min(16, Math.max(10, (pd.w - h.x2)*0.4));
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x2, h.y1), [ox+xd+3, h.y1]], false);
+      dxfPolyline(L, nextH(), 'DIM', [t(h.x2, h.y2), [ox+xd+3, h.y2]], false);
+      dxfPolyline(L, nextH(), 'DIM', [[ox+xd, h.y1], [ox+xd, h.y2]], false);
+      dxfPolyline(L, nextH(), 'DIM', [[ox+xd, h.y1], [ox+xd-2.2, h.y1+1.7]], false);
+      dxfPolyline(L, nextH(), 'DIM', [[ox+xd, h.y2], [ox+xd-2.2, h.y2-1.7]], false);
+      dxfText(L, nextH(), 'DIM', ox+xd+2, (h.y1+h.y2)/2 - 1.5, 3.5, `단축 ${dimFmt(h.h,2)} mm`);
+    }
+  }
+  /* 등분 피치 — 인접 절곡 마킹선 2선 사이 */
+  if(pd.pitch){
+    const y = 8;
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.pitch.x1, 0), t(pd.pitch.x1, y+3)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.pitch.x2, 0), t(pd.pitch.x2, y+3)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.pitch.x1, y), t(pd.pitch.x2, y)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.pitch.x1, y), t(pd.pitch.x1+1.7, y+1.7)], false);
+    dxfPolyline(L, nextH(), 'DIM', [t(pd.pitch.x2, y), t(pd.pitch.x2-1.7, y+1.7)], false);
+    const txt=`등분 피치 ${dimFmt(pd.pitch.value,2)} mm`;
+    dxfText(L, nextH(), 'DIM', ox + (pd.pitch.x1+pd.pitch.x2)/2 - dimTextWidthMm(txt,3)/2, y+2, 3.0, txt);
+  }
+}
 function buildDXF(m){
   const s=m.summary, p=m.p;
   const isJacket=(m.shape==='jacketFlange');
@@ -4695,7 +5285,7 @@ function buildDXF(m){
   dxfPair(L,9,'$HANDSEED'); dxfPair(L,5,'FFFF');
   dxfPair(L,0,'ENDSEC');
   // TABLES (LAYER) — v3.2 JACKET/GASKET/JUMPER layers are added for the double-wall shape only
-  const layers=[['0',7],['Fitting',7],['MARKING',2],['center',1],['we_text',7],['FLANGE',30],['INFO',8]];
+  const layers=[['0',7],['Fitting',7],['MARKING',2],['center',1],['we_text',7],['FLANGE',30],['INFO',8],['DIM',3]];
   if(isJacket) layers.push(['JACKET',4],['GASKET',6],['JUMPER',3]);
   dxfPair(L,0,'SECTION'); dxfPair(L,2,'TABLES');
   dxfPair(L,0,'TABLE'); dxfPair(L,2,'LAYER'); dxfPair(L,5,'2'); dxfPair(L,330,'0'); dxfPair(L,100,'AcDbSymbolTable'); dxfPair(L,70,layers.length);
@@ -4719,7 +5309,7 @@ function buildDXF(m){
   const sgnL = (Number(s.deltaL)>0?'+':'')+fmt(Number(s.deltaL||0),1);
   const K0 = Number(s.K!==undefined? s.K : 0.5);
   const rows = [
-    `[ FABUNROLL v3.3.2 (팹언롤) — 전개도 및 중량 산출표 ]`,
+    `[ FABUNROLL v3.3.3 (팹언롤) — 전개도 및 중량 산출표 ]`,
     `품명: ${m.def.label}   |   규격: ${state.size}A ${state.sch}   |   수량: ${s.qty} EA`,
     `입력 외경 OD: ${fmt(s.D,1)} mm   판두께 T: ${fmt(s.T,2)} mm   치수 기준: ${basisLabel}   전개 기준 외경 D_eff: ${fmt(s.DmNom!==undefined?s.DmNom:s.Dm,2)} mm${Number(s.deltaL)?`   (ΔL ${sgnL} mm → D_dev ${fmt(s.Dm,2)} mm)`:''}`,
     `전개 방식: ${ap.approx?'근사 전개 — ':'정확식 — '}${ap.method}${ap.approx?' · 분할 '+ap.divisions:''} · 절곡 마킹선 ${s.nDiv}등분 (${ndOpt.label}) · 이음매 ${s.seamDeg}° · 소재: ${matName} (비중 ${fmt(s.density,2)} g/cm³ · 참고 K ${K0.toFixed(2)})`,
@@ -4758,13 +5348,16 @@ function buildDXF(m){
     rows.push(`  ↳ ${mt.offsetDefinition||''} · 2D/DXF 기울기 방향 화살표 = 앞면 타원 중심(xc+c) → 뒷면 타원 중심(xc−c), −x 방향`);
   }
   rows.push(`※ v3.3 고지: 신규 5종 형상 — 오벌·다각 호퍼·원추 분기·테이퍼 엘보는 삼각측량 근사 전개(분할수 ${ap.divisions}) · 근사 전개 / 분할수 / 실측 확인 필수 · 판재 관통 홀은 판두께 반영 반타원 2개+직선 2변(수직 관통 절단 기준)이며 실측 확인 필수 · 모따기·용접 비드·열변형 미반영`);
-  if(m.mockup){ rows.push(`※ ${m.mockup.text}: ${String(m.def.label).replace(/\s*\[v3\.\d(\.\d)?\]/,'')} (v3.3.2 기준 목업·현장 실측 기록 없음) · 목업 체크리스트 ${m.mockup.checklist||''}`); }
+  if(m.mockup){ rows.push(`※ ${m.mockup.text}: ${String(m.def.label).replace(/\s*\[v3\.\d(\.\d)?\]/,'')} (v3.3.3 기준 목업·현장 실측 기록 없음) · 목업 체크리스트 ${m.mockup.checklist||''}`); }
+  rows.push(`※ v3.3.3 치수선(DIM): 별도 DIM 레이어에 전개 폭(W)·최대 높이(H)·최소 높이(Hmin)·등분 피치·홀 장축/단축(원형 Ø)·보정 요약을 기입 — 절단 경로(Fitting/FLANGE/JACKET/MARKING)에서 제외, CAD에서 선택 삭제 가능 · 화면 2D 뷰어 '치수선(DIM)' 토글(기본 ON)·입력값 변경 시 실시간 갱신`);
   rows.push(`※ 100 mm 기준선: 이 표 아래 INFO 레이어 가로·세로 기준선(각 길이 100.00 mm · 눈금 3개) — CAD/플롯 100% 배율에서 실측 100.0 mm 확인(가로·세로 둘 다) · 1:1 인쇄 실측용`);
   rows.push(`※ ${BETA_NOTICE_LINE} · 오류 제보: ${ERR_CONTACT}`);
   rows.push(`※ 고지(1): 치수 기준 ${basisLabel} 적용 · K-factor K=${K0.toFixed(2)} (D_eff = ID+2KT = (OD−2T)+2KT; K=1→OD, 0.5→Mean, 0→ID) · 전개 보정 ΔL=${sgnL} mm (모든 원통 전개 폭 π·D_eff+ΔL) · root gap=${fmt(Number(s.rootGap||0),1)} mm (적용 범위: 엘보 마이터·직관 경사 절단 이음의 전개 높이에만 +gap, 3D·타 형상 미적용) · 입력값 OD ${fmt(s.D,1)} / T ${fmt(s.T,2)} / D_eff ${fmt(s.DmNom!==undefined?s.DmNom:s.Dm,2)} mm · 절곡 마킹선 ${s.nDiv}등분(${ndOpt.kind==='roll'?'롤링':'스텝벤딩'}) · 이음매 ${s.seamDeg}° · 수량 ${s.qty} EA · K-factor·소재별 참고값은 현장 재질·장비별 실측 확인 필수`);
   rows.push(`※ 고지(2): ${ap.approx?'근사 전개(삼각측량 '+ap.divisions+'분할) — 오차 0.1% 이내라도 실물 목업 맞춤 확인 권장':'정확식 원통 전개 — 절단선은 등분 샘플링'} · 본 도면은 참고용이며 현장 제작 전 반드시 치수 검수 필수 · 제작 오차·안전 책임은 사용자에게 있습니다`);
   rows.push(`※ 이 주석/표는 레이어 INFO에만 표기되며 절단선(Fitting / FLANGE${isJacket?' / JACKET / JUMPER / MARKING':''}) 레이어와 분리되어 있습니다.`);
-  rows.push(`버전: FabUnroll v3.3.2 (${VER_LABEL}) · 생성 ${new Date().toISOString().slice(0,10)} · 오프라인 생성 (K-Factor·ΔL·root gap 입력값 자동 반영) · 오류 제보: ${ERR_CONTACT}`);
+  rows.push(`버전: FabUnroll v3.3.3 (${VER_LABEL}) · 생성 ${new Date().toISOString().slice(0,10)} · 오프라인 생성 (K-Factor·ΔL·root gap 입력값 자동 반영) · 오류 제보: ${ERR_CONTACT}`);
+  /* v3.3.3 DIM 보정 요약 (접합 오버랩 / root gap / ±ΔL / K-Factor) — DIM 레이어 상단 */
+  { const dParts=dimSummaryParts(m); if(dParts.length){ const maxPH=Math.max.apply(null, m.pieces.map(pc=>pc.h)); dxfText(L, nextH(), 'DIM', 0, maxPH+30, 4.0, '치수 보정 요약: '+dParts.join(' · ')); } }
   // pieces
   for(const pc of m.pieces){
     const ox=xoff, oy=0;
@@ -4793,6 +5386,7 @@ function buildDXF(m){
     dxfText(L, nextH(), 'we_text', ox, pc.h+12, Math.max(6, Math.min(16, pc.h*0.05)), `${pc.name}${pc.mult>1?` ×${pc.mult}`:''}  [W ${fmt(pc.w,1)} × H ${fmt(pc.h,1)} mm]${pc.approx?` [근사 전개 ${pc.bandDivisions}분할]`:''}${pc.overlap?` [OVERLAP +${pc.overlap.mm} mm ${pc.overlap.side==='both'?'양쪽':'한쪽'}]`:''}`);
     dxfText(L, nextH(), 'we_text', ox, -16, 5, `W = ${fmt(pc.w,1)} mm`, 'L');
     dxfText(L, nextH(), 'we_text', ox+pc.w-60, pc.h/2, 5, `H = ${fmt(pc.h,1)}`, 'L');
+    dxfDimPiece(L, nextH, buildPieceDimData(pc, m), ox);   /* v3.3.3 DIM 레이어 */
     xoff += pc.w + gap;
   }
   // table frame + notice -> separate INFO layer (never mixed with cut layers)
@@ -4803,7 +5397,7 @@ function buildDXF(m){
     dxfPolyline(L, nextH(), 'INFO', [[tx0,tyTop-rowH*i],[tx0+tw,tyTop-rowH*i]], false);
     dxfText(L, nextH(), 'INFO', tx0+6, tyTop-rowH*i+3.5, 6.5, rows[i-1]);
   }
-  dxfText(L, nextH(), 'INFO', tx0+6, tyTop+6, 7, `FabUnroll v3.3.2 (팹언롤)  ·  ${new Date().toISOString().slice(0,10)}  ·  오프라인 생성  ·  오류 제보: ${ERR_CONTACT}`);
+  dxfText(L, nextH(), 'INFO', tx0+6, tyTop+6, 7, `FabUnroll v3.3.3 (팹언롤)  ·  ${new Date().toISOString().slice(0,10)}  ·  오프라인 생성  ·  오류 제보: ${ERR_CONTACT}`);
   /* v3.3.1/v3.3.2 — 100 mm 기준선: 가로(0~100) + 세로(0~100) (INFO 레이어 전용 · 절단/마킹 레이어 미포함) */
   const calY = tyTop - rowH*(rows.length+1) - 24;
   dxfPolyline(L, nextH(), 'INFO', [[0,calY],[100,calY]], false);
@@ -4838,12 +5432,12 @@ function exportDXF(){
   if(!MODEL || MODEL.error){ toast('⚠ '+(MODEL && MODEL.error || '계산 오류')); return null; }
   const txt=buildDXF(MODEL);
   download(dxfFileName(MODEL), txt, 'application/dxf');
-  toast('⚠ 실물 미검증·가공 전 치수 확인 — DXF 저장 완료'+(MODEL.mockup?' ('+MODEL.mockup.text+' · 파일명 _UNVERIFIED)':'')+' — Fitting / FLANGE / MARKING / center / we_text(+JACKET 등) 레이어 + 한국어 중량표 포함'+(MODEL.summary.overlap>0?' · 접합 오버랩 탭은 MARKING(겹침 기준선)+INFO로 구분':''));
+  toast('⚠ 실물 미검증·가공 전 치수 확인 — DXF 저장 완료'+(MODEL.mockup?' ('+MODEL.mockup.text+' · 파일명 _UNVERIFIED)':'')+' — Fitting / FLANGE / MARKING / center / we_text(+JACKET 등) 레이어 + DIM 치수선 레이어 + 한국어 중량표 포함'+(MODEL.summary.overlap>0?' · 접합 오버랩 탭은 MARKING(겹침 기준선)+INFO로 구분':''));
   return txt;
 }
 function buildCSV(m){
   const s=m.summary;
-  const rows=[['FabUnroll v3.3.2 (팹언롤) — 제작 요약 · BOM'],['항목','값']];
+  const rows=[['FabUnroll v3.3.3 (팹언롤) — 제작 요약 · BOM'],['항목','값']];
   rows.push(['품명', m.def.label], ['규격', `${state.size}A ${state.sch} (${PIPE_SCH_META[state.sch]?PIPE_SCH_META[state.sch].std:''})`], ['외경 OD (mm)', s.D], ['판두께 T (mm)', s.T],
     ['치수 기준', s.basisLabel||s.basis], ['K-factor', Number(s.K||0).toFixed(2)], ['전개 기준 외경 D_eff (mm)', (s.DmNom!==undefined?s.DmNom:s.Dm).toFixed(2)], ['전개 보정 ΔL (mm)', Number(s.deltaL||0).toFixed(1)], ['개발 기준 D_dev (mm)', s.Dm.toFixed(2)], ['전개 둘레 π·D_eff+ΔL (mm)', (Math.PI*s.Dm).toFixed(2)],
     ['소재 / 비중 (g/cm³)', `${(MATERIALS[s.material]||MATERIALS.CS).label} / ${Number(s.density).toFixed(2)}`], ['root gap (mm)', Number(s.rootGap||0).toFixed(1)],
@@ -4888,10 +5482,18 @@ function buildCSV(m){
     rows.push(['--- BOM ---','']);
     for(const b of s.bom){ rows.push([`${b.item}: ${b.spec}`, `${b.qty} ${b.unit||''}${b.weight!==undefined?` · ${Number(b.weight).toFixed(2)} kg`:''}`]); }
   }
+  rows.push(['--- 치수선 DIM (v3.3.3 동적) ---','']);
+  for(const pc of m.pieces){ const pd=buildPieceDimData(pc, m); if(pd.isSection) continue;
+    rows.push([`DIM ${pc.name} — W × H (mm)`, `${Number(pd.w).toFixed(1)} × ${Number(pd.h).toFixed(1)}`]);
+    if(pd.minH) rows.push(['  최소 높이 Hmin (mm)', Number(pd.minH.value).toFixed(1)]);
+    if(pd.pitch) rows.push(['  등분 피치 (mm)', `${Number(pd.pitch.value).toFixed(2)} (${pd.pitch.count}등분)`]);
+    if(pd.hole) rows.push([pd.hole.isCircle ? '  홀 Ø (mm)' : '  홀 장축 × 단축 (mm)', pd.hole.isCircle ? Number(pd.hole.w).toFixed(2) : `장축 ${Number(pd.hole.w).toFixed(2)} × 단축 ${Number(pd.hole.h).toFixed(2)}`]);
+  }
+  { const dParts=dimSummaryParts(m); if(dParts.length) rows.push(['  보정 요약 (DIM)', dParts.join(' · ')]); }
   if(m.mockup){ rows.push([m.mockup.text, `체크리스트 ${m.mockup.checklist||''}`]); }
   rows.push(['100 mm 기준선 (실측 확인)', '인쇄/플롯 100% 배율에서 가로·세로 100.0 mm 실측 — DXF INFO 레이어 가로·세로 기준선 · 인쇄용 요약 100 mm 바(가로·세로)']);
   rows.push(['베타 고지', BETA_NOTICE_LINE]);
-  rows.push(['오류 제보', ERR_CONTACT + ' · 버전 FabUnroll v3.3.2']);
+  rows.push(['오류 제보', ERR_CONTACT + ' · 버전 FabUnroll v3.3.3']);
   rows.push(['총중량 (kg)', s.totalWeight.toFixed(2)],
     ['재료 단가 (원/kg)', s.price], ['예상 재료비 (원)', Math.round(s.cost)],
     ['고지', `참고용 전개도 — 현장 제작 전 치수 검수 필수 · K-factor K=${Number(s.K||0).toFixed(2)} · 전개 보정 ΔL=${Number(s.deltaL||0).toFixed(1)} mm · root gap=${Number(s.rootGap||0).toFixed(1)} mm(엘보 마이터·경사 절단 이음 전개 높이에만 적용) · 접합 오버랩 ${Number(s.overlap||0)} mm · 근사 전개 / 분할수 / 실측 확인 필수 · K·소재는 참고값(실측 확인 필수) · 근사 전개(삼각측량) 형상은 실물 목업 확인 필요`]);
@@ -4922,10 +5524,18 @@ function buildPrintHTML(m){
   }
   const bomHtml = (s.bom&&s.bom.length)? `<h2>3-2. BOM</h2><table><tr><th>품목</th><th>규격</th><th>수량</th><th>중량 (kg)</th></tr>${s.bom.map(b=>`<tr><td>${b.item}</td><td>${b.spec}</td><td>${b.qty} ${b.unit||''}</td><td>${b.weight!==undefined?fmt(b.weight,2):'-'}</td></tr>`).join('')}</table>`:'';
   const img3 = el('c3d').toDataURL('image/png');
-  const img2 = el('c2d').toDataURL('image/png');
-  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>FabUnroll (팹언롤) v3.3.2 (베타) — 제작 요약</title>
+  let img2;
+  if(view.dim2d===false){ view.dim2d=true; draw2D(); img2 = el('c2d').toDataURL('image/png'); view.dim2d=false; draw2D(); }
+  else { img2 = el('c2d').toDataURL('image/png'); }
+  let dimRowsHtml=''; const dimParts=dimSummaryParts(m);
+  for(const pc of m.pieces){ const pd=buildPieceDimData(pc, m); if(pd.isSection) continue;
+    const holeTxt = pd.hole ? (pd.hole.isCircle ? `${pd.holeCirclePrefix}Ø${dimFmt(pd.hole.w,2)}` : `장축 ${dimFmt(pd.hole.w,2)} × 단축 ${dimFmt(pd.hole.h,2)}`) : '—';
+    dimRowsHtml += `<tr><td>${pc.name}</td><td>${fmt(pd.w,1)}</td><td>${fmt(pd.h,1)}</td><td>${pd.minH?fmt(pd.minH.value,1):'—'}</td><td>${pd.pitch?fmt(pd.pitch.value,2)+' ('+pd.pitch.count+'등분)':'—'}</td><td>${holeTxt}</td></tr>`;
+  }
+  const dimHtml = `<h2>2-1. 2D 치수선 (DIM · v3.3.3 동적)</h2><table><tr><th>피스</th><th>전개 폭 W (mm)</th><th>최대 높이 H (mm)</th><th>최소 높이 Hmin (mm)</th><th>등분 피치 (mm)</th><th>홀 치수 (mm)</th></tr>${dimRowsHtml}</table>` + (dimParts.length? `<div class="note">DIM 보정 요약: ${dimParts.join(' · ')}</div>`:'');
+  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>FabUnroll (팹언롤) v3.3.3 (베타) — 제작 요약</title>
   <style>body{font-family:system-ui,'Malgun Gothic',sans-serif;color:#111;margin:26px;font-size:12px}h1{font-size:19px;margin:0 0 2px}h2{font-size:13px;margin:18px 0 6px;border-left:4px solid #2f6fde;padding-left:7px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:5px 7px;text-align:left}th{background:#f1f5fb}.note{margin-top:14px;padding:9px 11px;background:#fff5e6;border:1px solid #f0c674}.imgs{display:flex;gap:10px}.imgs img{width:50%;border:1px solid #ddd}.meta{color:#555}.calib{margin:12px 0 4px}.calib .meta{margin-top:2px}</style></head><body>
-  <h1>FabUnroll (팹언롤) v3.3.2 — 제작 요약 (무료 베타)</h1>
+  <h1>FabUnroll (팹언롤) v3.3.3 — 제작 요약 (무료 베타)</h1>
   <div class="meta">${new Date().toLocaleString('ko-KR')} · 오프라인 생성 · 오류 제보: ${ERR_CONTACT}</div>
   <div class="calib">
    <div style="display:flex;gap:26px;align-items:flex-end">
@@ -4933,7 +5543,7 @@ function buildPrintHTML(m){
     <div style="position:relative;width:16px;height:100mm"><div style="position:absolute;left:12px;top:0;width:2px;height:100mm;background:#111"></div><div style="position:absolute;left:6px;top:0;width:8px;height:2px;background:#111"></div><div style="position:absolute;left:8px;top:50mm;width:6px;height:1px;background:#111"></div><div style="position:absolute;left:6px;top:calc(100mm - 2px);width:8px;height:2px;background:#111"></div></div>
    </div>
    <div class="meta">100 mm 기준선(가로·세로) — <b>인쇄 화면 진입 시 '실제 자로 대조 필수'</b>: 1:1(100%) 인쇄 후 가로·세로 모두 자로 실측 100.0 mm인지 확인 (인쇄 설정: 배율 '100%' · '용지에 맞춤' 해제 · 머리글/바닥글 해제)</div></div>
-  <div class="note">${BETA_PRINT_LINE} · 오류 제보: ${ERR_CONTACT} · 버전 FabUnroll v3.3.2</div>
+  <div class="note">${BETA_PRINT_LINE} · 오류 제보: ${ERR_CONTACT} · 버전 FabUnroll v3.3.3</div>
   ${m.mockup?`<div class="note">⚠ ${m.mockup.text} — ${String(m.def.label).replace(/\s*\[v3\.\d(\.\d)?\]/,'')} · 체크리스트 ${m.mockup.checklist||''}</div>`:''}
   <h2>1. 품목 정보</h2>
   <table><tr><th>품명</th><td>${m.def.label}</td><th>규격</th><td>${state.size}A ${state.sch}</td></tr>
@@ -4945,14 +5555,15 @@ function buildPrintHTML(m){
   <tr><th>전개 방식</th><td colspan="3">${m.approx? (m.approx.approx?'⚠ 근사 전개(삼각측량 '+m.approx.divisions+'분할)':'정확식 원통 전개 · 절단선 등분 샘플링'):''} — K-factor K=${Number(s.K||0).toFixed(2)} (D_eff=${fmt(s.DmNom!==undefined?s.DmNom:s.Dm,2)} mm) · 전개 보정 ΔL=${Number(s.deltaL||0).toFixed(1)} mm · root gap=${Number(s.rootGap||0).toFixed(1)} mm(엘보 마이터·경사 절단 이음 전개 높이에만 적용) · K·소재는 참고값(실측 확인 필수) · 입력 OD ${fmt(s.D,1)} / T ${fmt(s.T,2)}</td></tr></table>
   <h2>2. 전개 피스</h2>
   <table><tr><th>피스</th><th>매수</th><th>전개 W × H (mm)</th><th>면적 (m²)</th></tr>${pieceRows}</table>
+  ${dimHtml}
   <h2>3. 중량·재료비</h2>
   <table><tr><th>전개 면적 합계 — 배관</th><td>${fmt(s.areaM2,4)} m²</td><th>단중 — 배관</th><td>${fmt(s.weightSet,2)} kg</td></tr>
   <tr><th>수량</th><td>${s.qty} EA</td><th>총중량 (플랜지 포함)</th><td>${fmt(s.totalWeight,2)} kg</td></tr>
   <tr><th>재료 단가</th><td>${fmtInt(s.price)} 원/kg</td><th>예상 재료비</th><td>${fmtInt(s.cost)} 원</td></tr></table>
   ${flHtml}${bomHtml}
-  <h2>4. 미리보기</h2>
+  <h2>4. 미리보기 (2D 이미지에 치수선 DIM 포함)</h2>
   <div class="imgs"><img src="${img3}"><img src="${img2}"></div>
-  <div class="note">※ 본 도면은 참고용 전개도입니다. <b>현장 제작 전 반드시 치수 검수를 하십시오.</b> 제작 오차·안전에 대한 책임은 사용자에게 있습니다.<br>K-factor K=${Number(s.K||0).toFixed(2)} · 전개 보정 ΔL=${Number(s.deltaL||0).toFixed(1)} mm · root gap=${Number(s.rootGap||0).toFixed(1)} mm(적용: 엘보 마이터·경사 절단 이음) · K·소재는 참고값·실측 확인 권장 · ${m.approx? (m.approx.approx?'근사 전개(삼각측량 '+m.approx.divisions+'분할) — 실물 목업 맞춤 확인 필요':'정확식 원통 전개'):''}${m.mockup?' · ⚠ '+m.mockup.text:''} · ${BETA_NOTICE_LINE} · 버전 FabUnroll v3.3.2</div>
+  <div class="note">※ 본 도면은 참고용 전개도입니다. <b>현장 제작 전 반드시 치수 검수를 하십시오.</b> 제작 오차·안전에 대한 책임은 사용자에게 있습니다.<br>K-factor K=${Number(s.K||0).toFixed(2)} · 전개 보정 ΔL=${Number(s.deltaL||0).toFixed(1)} mm · root gap=${Number(s.rootGap||0).toFixed(1)} mm(적용: 엘보 마이터·경사 절단 이음) · K·소재는 참고값·실측 확인 권장 · ${m.approx? (m.approx.approx?'근사 전개(삼각측량 '+m.approx.divisions+'분할) — 실물 목업 맞춤 확인 필요':'정확식 원통 전개'):''}${m.mockup?' · ⚠ '+m.mockup.text:''} · ${BETA_NOTICE_LINE} · 버전 FabUnroll v3.3.3</div>
   </body></html>`;
 }
 function exportPrint(){
@@ -4969,7 +5580,7 @@ function toast(msg){
 /* =======================================================================
    Boot + test API
    ======================================================================= */
-/* v3.3.2 SEO: 소개·FAQ 모달 열기/닫기 */
+/* v3.3.2 SEO: 소개·FAQ 모달 열기/닫기 (v3.3.3 유지) */
 function bindAbout(){
   const modal = el('about-fabunroll'), btn = el('btnAbout'), close = el('aboutClose');
   if(!modal || !btn) return;
@@ -5077,6 +5688,10 @@ window.PSU = {
   /* v3.3.1 — 실물 미검증 배지 · 100 mm 기준선 */
   mockupBadge(){ const b=el('mockBadge'); return b? {shown: b.style.display!=='none' && b.textContent.length>0, text: b.textContent} : null; },
   calibration(){ return LAST2D ? Object.assign({}, LAST2D) : null; },
+  /* v3.3.3 — 2D 동적 치수선(DIM) */
+  dimInfo(){ return DIM_STATE.last ? JSON.parse(JSON.stringify(DIM_STATE.last)) : null; },
+  setDim(on){ view.dim2d = !!on; const cb=el('dimOn'); if(cb) cb.checked=!!on; draw2D(); return { on:view.dim2d, annotations:(DIM_STATE.last && DIM_STATE.last.annotations || []).length }; },
+  dimVisible(){ const cb=el('dimOn'); return { view:view.dim2d!==false, checkbox: cb? !!cb.checked : null }; },
   allShapes(){ return Object.keys(SHAPES); },
   visibleShapes(){ return Object.keys(SHAPES).filter(k=>!SHAPES[k].hidden); },
   dxf(){ return (MODEL && !MODEL.error)? buildDXF(MODEL) : ''; },
